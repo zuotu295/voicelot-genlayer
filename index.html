@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>VoiceLot — Recording reservations</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand"><i>◖)))</i> VoiceLot</div>
+      <button id="publish">＋ List a take</button
+      ><button id="connect">◉　Connect wallet</button>
+    </header>
+    <main>
+      <div class="heading">
+        <div>
+          <small>01 / RECORDING MARKET</small>
+          <h1>Placement desk</h1>
+        </div>
+        <form id="lookup">
+          <input
+            type="number"
+            min="1"
+            id="number"
+            placeholder="Lot no."
+            required
+            aria-label="Lot number"
+          /><button>Open ↗</button>
+        </form>
+      </div>
+      <div class="columns">
+        <section>
+          <article>
+            <div class="row">
+              <small id="lotid">SELECT A LOT</small
+              ><button id="refresh">Refresh ↻</button>
+            </div>
+            <h2 id="title">Loading takes…</h2>
+            <div id="owner"></div>
+            <div class="row">
+              <h3>Usage calendar</h3>
+              <span>52 weeks</span>
+            </div>
+            <div id="calendar"></div>
+            <p class="key"><i></i> Exclusive　 <i></i> Shared　 <i></i> Open</p>
+          </article>
+          <div class="row">
+            <h3>Request ledger</h3>
+            <span id="count"></span>
+          </div>
+          <div id="ledger"></div>
+        </section>
+        <aside>
+          <small>02 / BUYER</small>
+          <h2>Request a run</h2>
+          <form id="offer">
+            <div class="row">
+              <label
+                >First week<input
+                  type="number"
+                  id="start"
+                  min="1"
+                  max="52"
+                  value="1"
+                  required /></label
+              ><label
+                >Last week<input
+                  type="number"
+                  id="end"
+                  min="1"
+                  max="52"
+                  value="6"
+                  required
+              /></label>
+            </div>
+            <label
+              >Placement brief<textarea
+                minlength="8"
+                maxlength="240"
+                id="brief"
+                required
+                placeholder="Exclusive use for radio and podcasts only."
+              ></textarea>
+            </label>
+            <p>
+              Specify exclusive or shared use for radio, podcasts or online
+              video streaming. Leave dates and payment terms out.
+            </p>
+            <button id="submit">Request placement　↗</button>
+          </form>
+          <p>
+            GenLayer interprets your brief. The owner confirms available slots.
+            Public requests only. No payment or rights transfer.
+          </p>
+          <hr />
+          <h3>Recent takes</h3>
+          <div id="recent"></div>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div>
+        <span class="dot">●</span>　<span id="status" role="status"
+          >Studionet · Read only</span
+        >
+        <a id="tx" target="_blank"></a>
+        <button id="resume" hidden>Resume tracking</button>
+      </div>
+      <nav>
+        <a id="contract">Contract ↗</a>　<a id="deployment">Deployment ↗</a>
+      </nav>
+    </footer>
+    <dialog id="wallet">
+      <form method="dialog"><button>Close ×</button></form>
+      <small>STUDIONET / 61999</small>
+      <h2>Connect to VoiceLot</h2>
+      <p>Choose a wallet for listing, requesting or reviewing placements.</p>
+      <div id="choices"></div>
+    </dialog>
+    <dialog id="listing">
+      <form method="dialog"><button>Close ×</button></form>
+      <h2>List a recording</h2>
+      <form id="create">
+        <label
+          >Recording and season<input
+            id="name"
+            required
+            minlength="4"
+            maxlength="100"
+            placeholder="Metro ident · 20s · 2027"
+        /></label>
+        <p>
+          Name the recording and define the start of your 52-week season. Do not
+          list the same rights twice.
+        </p>
+        <button>Publish take ↗</button>
+      </form>
+    </dialog>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

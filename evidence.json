@@ -1,0 +1,106 @@
+{
+  "chain": 61999,
+  "events": [
+    {
+      "name": "deploy",
+      "args": [],
+      "hash": "0x730b36160273b720acb866b76e3be8edd46ca3f4391ad05062c2ca5a6f8808d2",
+      "actor": "0x8321586598C0d0B2154fA55F0b587f98F3F9F535",
+      "ok": true,
+      "consensus": "MAJORITY_AGREE",
+      "status": "FINALIZED"
+    },
+    {
+      "name": "list_take",
+      "args": [
+        "Night train / 15 sec"
+      ],
+      "hash": "0x9f1191f7625f9fae11e5bdcdb442a404c194f3eb511d66865ca0fa38cfd38722",
+      "actor": "0x8321586598C0d0B2154fA55F0b587f98F3F9F535",
+      "ok": true,
+      "consensus": "MAJORITY_AGREE",
+      "status": "FINALIZED"
+    },
+    {
+      "name": "request",
+      "args": [
+        1,
+        1,
+        6,
+        "Exclusive use for radio and podcasts only."
+      ],
+      "hash": "0xcf4e2bdfd2c9c23673d929436c987a4c494db967e14fa24206ca8145731019b1",
+      "actor": "0xD0f56Cd94f96789B25B00623654dd0ae1f7fEF4e",
+      "ok": true,
+      "consensus": "MAJORITY_AGREE",
+      "status": "FINALIZED"
+    },
+    {
+      "name": "decide",
+      "args": [
+        1,
+        1,
+        true
+      ],
+      "hash": "0x943b3285ade5de1e02f46cf6561eba49e29bc662987965ad87ccd513a74f16cd",
+      "actor": "0x8321586598C0d0B2154fA55F0b587f98F3F9F535",
+      "ok": true,
+      "consensus": "MAJORITY_AGREE",
+      "status": "FINALIZED"
+    },
+    {
+      "name": "request",
+      "args": [
+        1,
+        4,
+        9,
+        "Non-exclusive use only on radio."
+      ],
+      "hash": "0x94257825b4569dff4373a6cc1cc7f524ede46c39187e8bc0c9e83ae7b996afe7",
+      "actor": "0xD0f56Cd94f96789B25B00623654dd0ae1f7fEF4e",
+      "ok": true,
+      "consensus": "MAJORITY_AGREE",
+      "status": "FINALIZED"
+    }
+  ],
+  "address": "0xd97cfaA15F35Ce59c697B5b5ABA55eD00ffDf3D0",
+  "record": {
+    "number": 1,
+    "owner": "0x8321586598c0d0b2154fa55f0b587f98f3f9f535",
+    "title": "Night train / 15 sec",
+    "offers": [
+      {
+        "id": 1,
+        "buyer": "0xd0f56cd94f96789b25b00623654dd0ae1f7fef4e",
+        "start": 1,
+        "end": 6,
+        "brief": "Exclusive use for radio and podcasts only.",
+        "channels": [
+          "podcast",
+          "radio"
+        ],
+        "exclusive": true,
+        "blockedBy": 0,
+        "state": "BOOKED"
+      },
+      {
+        "id": 2,
+        "buyer": "0xd0f56cd94f96789b25b00623654dd0ae1f7fef4e",
+        "start": 4,
+        "end": 9,
+        "brief": "Non-exclusive use only on radio.",
+        "channels": [
+          "radio"
+        ],
+        "exclusive": false,
+        "blockedBy": 1,
+        "state": "CONFLICT"
+      }
+    ]
+  },
+  "browser": {
+    "hash": "0xa3a903ded7960ffc74df825562425a2e70b1fb67ddf7aaa577fa7bf3091401eb",
+    "status": "FINALIZED",
+    "consensus": "MAJORITY_AGREE"
+  }
+}
