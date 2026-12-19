@@ -1,12 +1,12 @@
 # VoiceLot
 
-[Contract](https://explorer-studio.genlayer.com/address/0xd97cfaA15F35Ce59c697B5b5ABA55eD00ffDf3D0) · [Deployment](https://explorer-studio.genlayer.com/transactions/0x730b36160273b720acb866b76e3be8edd46ca3f4391ad05062c2ca5a6f8808d2)
+[Open the placement desk](https://zuotu295.github.io/voicelot-genlayer/) · [Contract](https://explorer-studio.genlayer.com/address/0xd97cfaA15F35Ce59c697B5b5ABA55eD00ffDf3D0) · [Deployment](https://explorer-studio.genlayer.com/transactions/0x730b36160273b720acb866b76e3be8edd46ca3f4391ad05062c2ca5a6f8808d2)
 
 **Marketplace** · A voice studio can offer the same recording to different producers. A six-week exclusive radio run should block even a shared radio request in week six, while leaving video inventory available. Buyers and sellers see the original placement instruction and the same public calendar.
 
 ## Try it
 
-1. Open lot 1 without a wallet. Compare the first booking with the blocked request. Hover over a calendar cell for its week and status.
+1. Open [lot 1](https://zuotu295.github.io/voicelot-genlayer/#1) without a wallet. Compare the first booking with the blocked request. Hover over a calendar cell for its week and status.
 2. Connect a browser wallet, select **List a take**, and name a recording, edition and season start. Example: “Night train • 15s • week 1 starts 2027-01-04”. Share the numbered lot link.
 3. In another wallet, choose inclusive weeks 1–6 and request “Exclusive use for radio and podcasts only.” Confirm in your wallet. The seller can now inspect the canonical scope and book or decline. The buyer can withdraw before a decision.
 4. Once booked, request “Non-exclusive use only on radio.” for weeks 4–9. The ledger links the conflict to the first booking. Try online video streaming to use independent inventory.
